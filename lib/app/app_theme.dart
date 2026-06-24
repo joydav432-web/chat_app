@@ -19,6 +19,8 @@ class AppTheme {
     ),
 
     textTheme: const TextTheme(
+
+
       headlineLarge: TextStyle(
         fontSize: 32,
         fontWeight: FontWeight.bold,
@@ -61,8 +63,17 @@ class AppTheme {
     ),
 
     inputDecorationTheme: InputDecorationTheme(
+
+
+
+
+      labelStyle: TextStyle(
+        color: Colors.white,
+        fontWeight: FontWeight.w500,
+        fontSize: 14,
+      ),
       filled: true,
-      fillColor: Colors.white.withOpacity(0.05),
+      fillColor: Colors.white.withOpacity(0.5),
       contentPadding: const EdgeInsets.symmetric(
         horizontal: 20,
         vertical: 18,
@@ -85,7 +96,7 @@ class AppTheme {
         ),
       ),
       hintStyle: const TextStyle(
-        color: Colors.white38,
+        color: Colors.white,
         fontSize: 14,
       ),
       prefixIconColor: Colors.white70,

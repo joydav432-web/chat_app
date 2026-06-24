@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../auth/screen/signin_screen.dart';
 import '../auth/screen/signup_screen.dart';
 import '../auth/screen/splash_screen.dart';
 import '../home/screen/home_screen.dart';
@@ -23,6 +24,12 @@ class AppRoutes{
         case SignupScreen.name:
           widget = SignupScreen();
           break;
+
+
+          case SigninScreen.name:
+            widget = SigninScreen();
+            break;
+
 
 
 
