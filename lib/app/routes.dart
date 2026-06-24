@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 
+import '../auth/screen/signup_screen.dart';
 import '../auth/screen/splash_screen.dart';
+import '../home/screen/home_screen.dart';
 class AppRoutes{
 
   static Route <dynamic>? onGenarateRoute(RouteSettings settings) {
@@ -11,6 +13,17 @@ class AppRoutes{
       case SplashScreen.name:
         widget = SplashScreen();
         break;
+
+
+      case HomeScreen.name:
+        widget = HomeScreen();
+        break;
+
+
+        case SignupScreen.name:
+          widget = SignupScreen();
+          break;
+
 
 
     }
