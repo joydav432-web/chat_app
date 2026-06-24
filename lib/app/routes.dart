@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 
+import '../auth/screen/forget_password.dart';
 import '../auth/screen/signin_screen.dart';
 import '../auth/screen/signup_screen.dart';
 import '../auth/screen/splash_screen.dart';
+import '../auth/screen/verifyaccount_screen.dart';
 import '../home/screen/home_screen.dart';
 class AppRoutes{
 
@@ -29,6 +31,15 @@ class AppRoutes{
           case SigninScreen.name:
             widget = SigninScreen();
             break;
+
+            case ForgetPassword.name:
+              widget = ForgetPassword();
+              break;
+
+              case VerifyAccountScreen.name:
+                widget = VerifyAccountScreen();
+                break;
+
 
 
 

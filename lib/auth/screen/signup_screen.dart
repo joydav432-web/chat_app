@@ -49,6 +49,7 @@ class _SignupScreenState extends State<SignupScreen> {
               const SizedBox(height: 20),
 
               CustomTextFormField(
+
                 hintText: 'Full Name',
                 labelText: "Name",
               ),
@@ -77,7 +78,10 @@ class _SignupScreenState extends State<SignupScreen> {
 
               CustomElevatedButton(
                 text: 'Sign Up',
-                onPressed: () {},
+                onPressed: () {
+
+                  Navigator.pushNamed(context, '/verifyAccount');
+                },
               ),
 
 

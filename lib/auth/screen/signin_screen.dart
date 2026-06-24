@@ -96,7 +96,10 @@ class _SigninScreenState extends State<SigninScreen> {
               ),
             ),
 
-            TextButton(onPressed: (){},
+            TextButton(onPressed: (){
+
+              Navigator.pushNamed(context, '/forgetpassword');
+            },
                 child: Text('Forgot Password?',
                     style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                   color: Colors.blueAccent,
