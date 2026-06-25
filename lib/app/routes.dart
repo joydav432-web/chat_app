@@ -36,10 +36,13 @@ class AppRoutes{
               widget = ForgetPassword();
               break;
 
-              case VerifyAccountScreen.name:
-                widget = VerifyAccountScreen();
-                break;
+      case VerifyAccountScreen.name:
+        final email = settings.arguments as String;
 
+        widget = VerifyAccountScreen(
+          email: email,
+        );
+        break;
 
 
 

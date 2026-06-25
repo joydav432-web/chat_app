@@ -1,5 +1,6 @@
 import 'package:chat_app/auth/screen/signup_screen.dart';
 import 'package:flutter/material.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 
 class SplashScreen extends StatefulWidget {
@@ -15,10 +16,22 @@ class _SplashScreenState extends State<SplashScreen> {
   @override
   void initState() {
     super.initState();
+    checkLogin();
+  }
 
-    Future.delayed(const Duration(seconds: 8), () {
+  Future<void> checkLogin() async {
+    await Future.delayed(const Duration(seconds: 3));
+
+    final prefs = await SharedPreferences.getInstance();
+    String? token = prefs.getString("token");
+
+    if (!mounted) return;
+
+    if (token != null && token.isNotEmpty) {
+      Navigator.pushReplacementNamed(context, '/home');
+    } else {
       Navigator.pushReplacementNamed(context, SignupScreen.name);
-    });
+    }
   }
 
 
@@ -49,17 +62,25 @@ class _SplashScreenState extends State<SplashScreen> {
             const SizedBox(height: 32),
             Text(
               'ChatBar',
-              style: Theme.of(context).textTheme.headlineLarge?.copyWith(
-                    letterSpacing: 2,
-                    color: Colors.white,
-                  ),
+              style: Theme
+                  .of(context)
+                  .textTheme
+                  .headlineLarge
+                  ?.copyWith(
+                letterSpacing: 2,
+                color: Colors.white,
+              ),
             ),
             const SizedBox(height: 12),
             Text(
               'The simplest way to stay connected',
-              style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                    color: Colors.white70,
-                  ),
+              style: Theme
+                  .of(context)
+                  .textTheme
+                  .bodyMedium
+                  ?.copyWith(
+                color: Colors.white70,
+              ),
             ),
 
             Spacer(),

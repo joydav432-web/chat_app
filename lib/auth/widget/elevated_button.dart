@@ -8,7 +8,8 @@ class CustomElevatedButton extends StatelessWidget {
     this.width = double.infinity,
     this.height = 50,
     this.isLoading = false,
-    this.icon,
+      this.icon,
+    this.child,
   });
 
   final String text;
@@ -17,6 +18,8 @@ class CustomElevatedButton extends StatelessWidget {
   final double height;
   final bool isLoading;
   final Widget? icon;
+  final Widget? child;
+
 
   @override
   Widget build(BuildContext context) {
